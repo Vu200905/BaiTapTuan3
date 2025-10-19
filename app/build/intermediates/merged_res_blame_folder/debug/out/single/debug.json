@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.example.uthapp-merged_res-66:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.uthapp-main-68:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.uthapp-merged_res-66:/drawable_uth_logo.png.flat",
+        "source": "com.example.uthapp-main-68:/drawable/uth_logo.png"
+    },
+    {
+        "merged": "com.example.uthapp-merged_res-66:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.uthapp-main-68:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.uthapp-merged_res-66:/drawable_uth_building.png.flat",
+        "source": "com.example.uthapp-main-68:/drawable/uth_building.png"
+    }
+]

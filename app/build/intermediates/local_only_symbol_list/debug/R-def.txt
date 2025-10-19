@@ -1,0 +1,15 @@
+R_DEF: Internal format may change without notice
+local
+color launcher_background
+color md_theme_light_background
+color md_theme_light_onPrimary
+color md_theme_light_onSecondary
+color md_theme_light_onSurface
+color md_theme_light_primary
+color md_theme_light_secondary
+color md_theme_light_surface
+drawable uth_building
+drawable uth_logo
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
